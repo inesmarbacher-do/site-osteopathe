@@ -1,0 +1,21 @@
+Images du site. Pour remplacer une image, gardez le même nom de fichier.
+
+Haut de page : cm-logo-ines.png
+Présentation : portrait-ines.jpg
+
+Pourquoi consulter ?
+  cm-cervicalgies.png   Douleurs musculaires et articulaires
+  cm-trouble-dig.png    Troubles fonctionnels et tensions chroniques
+  cm-maternite.png      Santé de la femme, périnatalité et fertilité
+  cm-stress.png         Prévention, stress et bien-être global
+
+Pour qui ? (mes domaines d'accompagnement)
+  cm-sante-femme.png    Santé de la femme
+  cm-perinat.png        Parcours de fertilité et périnatalité
+  cm-usp.png            Soins palliatifs et fin de vie
+  cm-domicile.png       Consultations à domicile
+  cm-tms.png            Santé et qualité de vie au travail
+  cm-dl.png             Drainage lymphatique manuel
+
+Non utilisées pour l'instant : cm-machoire.png, cm-migraine.png,
+illustration-accueil.png, illustration-drainage.jpg

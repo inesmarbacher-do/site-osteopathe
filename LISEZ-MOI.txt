@@ -1,0 +1,25 @@
+SITE INTERNET — INÈS MARBACHER, OSTÉOPATHE D.O.
+================================================
+
+Pour voir le site : double-cliquez sur index.html (il s'ouvre dans votre navigateur).
+
+CONTENU DU DOSSIER
+- index.html      : le texte et la structure de la page
+- css/style.css   : couleurs, polices, tailles, mise en page
+- js/main.js      : menu sur téléphone et onglet actif
+- images/         : vos photos et illustrations (voir images/LISEZ-MOI.txt)
+
+À COMPLÉTER PLUS TARD (cherchez ces repères dans index.html)
+- « LIEN GOOGLE »  : remplacer href="#" par le lien de votre fiche Google Business,
+                     et supprimer data-pending="true" pour activer le bouton.
+- « LIEN RESALIB » : remplacer le paragraphe par un bouton vers votre page Resalib.
+- « N° RPPS / ADELI » et « Mentions légales » dans le pied de page.
+
+DEMANDES DU MÉMOIRE (PDF)
+Par défaut, le formulaire ouvre un e-mail prérempli adressé à imarbacher@hotmail.fr.
+Pour recevoir les demandes automatiquement : créez un formulaire gratuit sur
+https://formspree.io, puis collez son adresse en haut de js/main.js
+(ligne ADRESSE_FORMULAIRE_MEMOIRE). Vous recevrez chaque demande par e-mail.
+
+CHANGER UNE COULEUR OU UNE TAILLE DE POLICE
+Tout est regroupé en haut de css/style.css (bloc :root).
